@@ -11,7 +11,7 @@ class Solution {
             max = Math.max(max,nums[i]);
 
             if(nums[i]<max){
-                right=i;
+               left=i;
             }
         }
 
@@ -19,11 +19,11 @@ class Solution {
             min = Math.min(min,nums[i]);
 
             if(nums[i]>min){
-                left =i;
+                right =i;
             }
         }
         if(left ==-1) return 0;
-        return right-left+1;
+        return left-right+1;
         
     }
 }
